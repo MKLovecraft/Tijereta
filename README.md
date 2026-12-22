@@ -1,0 +1,106 @@
+<div align="center">
+
+<img src="img/logo.png" alt="Tijereta" width="140">
+
+# Tijereta
+
+**Sacá clips de películas, series y videos, cortados en el cuadro exacto. Para Windows y Linux**
+
+**[⬇ Descargar Tijereta](../../releases/latest)**
+
+[Español](#español) · [English](#english)
+
+</div>
+
+![Tijereta con un clip marcado y los subtítulos en español](img/captura.png)
+
+## Español
+
+Arrastrás un video, marcás inicio y fin, y exportás. Una sola ventana, sin mil opciones.
+
+### Qué hace
+
+- **Corte exacto:** lo que ves al marcar es el primer y el último cuadro del clip.
+- **Tres formas de marcar:** con botones, arrastrando las manijas o escribiendo el tiempo (`1:23.5`).
+- **Recortar un área:** marcás con el mouse una parte de la imagen y sale solo eso, en 9:16, 4:5, 1:1, 4:3, 16:9 o la forma que quieras. Para clips verticales, GIF y avatares.
+- **Audio y subtítulos:** si el video trae varios, elegís el idioma del sonido y qué subtítulos quedan pegados en el clip, o los ocultás.
+- **Peso máximo:** escribís el límite del sitio y la calidad se acomoda para entrar.
+- **Casi cualquier video:** MKV, MP4, WebM, AVI, MOV, TS, VOB y más. No hace falta K-Lite.
+
+| Formato | Para qué |
+|---|---|
+| WebM | Usa AV1: rápido y liviano |
+| WebM VP9 | Sitios que no aceptan AV1; más lento |
+| MP4 H.264 | Se abre en cualquier lado |
+| MP4 H.265 | Pesa menos, pero no todos los sitios y equipos lo abren |
+| GIF | Sin sonido |
+| Corte directo | No recodifica la imagen. Empieza un poco antes de la marca |
+| TikTok | 1080p, hasta 30 fps |
+| TikTok 60 fps | 1080p, hasta 60 fps. No inventa cuadros: si el video tiene menos, quedan los que tiene |
+| 4chan: /gif/, /wsg/, /r/ y /wsr/, /b/ y /bant/, otros | WebM VP9 que entra en el peso de cada tablón, sin sonido donde lo rechazan |
+| X, Reddit, Instagram, WhatsApp · Telegram, Discord | MP4 pensado para cada red |
+
+Las redes recomprimen lo que subís y eso no se puede evitar: esos modos les dan un archivo con calidad de sobra para que se note lo menos posible.
+
+### Instalar
+
+**En Windows**
+
+1. Bajá **`Tijereta-Setup.exe`** desde [Releases](../../releases/latest) y abrilo.
+2. Elegí cómo instalarlo:
+   - **Normal:** para tu usuario de Windows, con desinstalador y menú Inicio.
+   - **Portable:** el programa y tus ajustes en una sola carpeta, por ejemplo en otro disco o un pendrive.
+
+No pide permisos de administrador.
+
+> Windows puede mostrar «Windows protegió su PC» porque el programa no tiene firma digital. Tocá **Más información** y después **Ejecutar de todas formas**.
+
+**En Linux** (64 bits, Ubuntu 22.04, Debian 12, Fedora 36 o más nuevas)
+
+1. Bajá **`Tijereta-x86_64.AppImage`** desde [Releases](../../releases/latest).
+2. Clic derecho, Propiedades, y permití ejecutarlo como programa (o `chmod +x Tijereta-x86_64.AppImage`).
+3. Doble clic. No instala nada; los ajustes quedan en `~/.config/Tijereta`.
+
+### Actualizar
+
+Cuando hay una versión nueva aparece el botón **Actualizar** arriba a la derecha. Se instala sola y conserva tus ajustes.
+
+### Atajos
+
+| Tecla | Qué hace |
+|---|---|
+| `Espacio` | Reproducir o pausar |
+| `I` / `O` | Marcar inicio / fin |
+| `←` `→` | Un cuadro (con `Shift`, un segundo) |
+| `V` | Repetir el clip |
+| `A` | Recortar un área |
+| `+` / `-` o rueda | Acercar o alejar la línea de tiempo |
+| `Ctrl+O` / `Ctrl+W` / `Ctrl+E` | Abrir / cerrar / exportar |
+
+### Requisitos y privacidad
+
+Windows 10 u 11 de 64 bits, o Linux de 64 bits. Tus videos no salen de tu compu: Tijereta solo se conecta a GitHub para buscar actualizaciones.
+
+## English
+
+![Tijereta in English](img/screenshot.png)
+
+Drop a video, set start and end, export. One window, no clutter. The *tijereta* is a South American bird with a scissor-shaped tail.
+
+- **Exact cuts:** what you see when you set a mark is the first and last frame of the clip.
+- **Crop an area:** drag over part of the picture and export just that, in 9:16, 4:5, 1:1, 4:3, 16:9 or any shape. For vertical clips, GIFs and avatars.
+- **Audio and subtitles:** pick the audio language, and which subtitles get drawn on the clip, or hide them.
+- **Max size:** type the site's limit and the quality adjusts to fit.
+- **Formats:** WebM (AV1 or VP9), MP4 (H.264 or H.265), GIF, a direct cut with no re-encoding, and modes for TikTok (30 or 60 fps, no made-up frames), 4chan (fits each board's limit), Reddit, X, Instagram, WhatsApp · Telegram and Discord.
+- **Linux:** download **`Tijereta-x86_64.AppImage`** from [Releases](../../releases/latest), allow it to run as a program (`chmod +x`) and double-click it. Ubuntu 22.04, Debian 12, Fedora 36 or newer.
+- **Install on Windows:** download **`Tijereta-Setup.exe`** from [Releases](../../releases/latest). Pick *Normal* (Start menu and uninstaller) or *Portable* (app and settings in one folder). No admin rights needed.
+- **SmartScreen:** the app isn't signed, so Windows may warn you. Click **More info**, then **Run anyway**.
+- **Updates:** an **Update** button shows up when a new version is out. It installs by itself and keeps your settings.
+- **Requirements:** Windows 10 or 11, or Linux, 64-bit.
+- **Privacy:** your videos never leave your computer. Tijereta only contacts GitHub to check for updates.
+
+---
+
+© 2026 Gotten Kimihiro. Todos los derechos reservados · All rights reserved.
+
+Incluye [FFmpeg](https://ffmpeg.org) (GPL, compilado por [BtbN](https://github.com/BtbN/FFmpeg-Builds)), [Qt](https://www.qt.io) (LGPL) y [Python](https://www.python.org) (PSF).
