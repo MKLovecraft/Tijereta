@@ -12,7 +12,7 @@
 
 </div>
 
-![Tijereta con un clip marcado y dos textos sobre la imagen](img/captura.png)
+![Tijereta con un clip marcado y un área vertical para recortar](img/captura.png)
 
 ## Español
 
@@ -24,7 +24,6 @@ Arrastrás un video, marcás inicio y fin, y exportás. Una sola ventana, sin mi
 - **Tres formas de marcar:** con botones, arrastrando las manijas o escribiendo el tiempo (`1:23.5`).
 - **Duración a medida:** ves cuánto dura lo que marcaste, y si escribís cuánto querés, en segundos o minutos, el fin se acomoda solo.
 - **Recortar un área:** marcás con el mouse una parte de la imagen y sale solo eso, en 9:16, 4:5, 1:1, 4:3, 16:9 o la forma que quieras. Para clips verticales, GIF y avatares.
-- **Texto sobre la imagen:** uno o varios, en GIF y videos, con las fuentes de tu compu y el color que quieras. Los movés y agrandás con el mouse.
 - **Ver solo lo marcado:** un botón repite la parte elegida antes de exportar.
 - **Audio y subtítulos:** si el video trae varios, elegís el idioma del sonido y qué subtítulos quedan pegados en el clip, o los ocultás.
 - **Peso máximo:** escribís el límite del sitio y la calidad se acomoda para entrar.
@@ -45,6 +44,12 @@ Arrastrás un video, marcás inicio y fin, y exportás. Una sola ventana, sin mi
 | X, Reddit, Instagram, WhatsApp · Telegram, Discord | MP4 pensado para cada red |
 
 Las redes recomprimen lo que subís y eso no se puede evitar: esos modos les dan un archivo con calidad de sobra para que se note lo menos posible.
+
+### También: texto en tus GIF y videos
+
+Si querés, antes de exportar podés escribir algo sobre la imagen. Tocás **Poner texto**, elegís una fuente de tu compu y el color, y lo movés o agrandás con el mouse. Podés poner más de uno, y sale igual que como lo ves.
+
+![Un GIF con dos textos en Tijereta](img/texto.png)
 
 ### Instalar
 
@@ -95,7 +100,6 @@ Drop a video, set start and end, export. One window, no clutter. The *tijereta* 
 - **Exact cuts:** what you see when you set a mark is the first and last frame of the clip.
 - **Set the length:** see how long your selection is, or type how long you want it, in seconds or minutes, and the end moves by itself.
 - **Crop an area:** drag over part of the picture and export just that, in 9:16, 4:5, 1:1, 4:3, 16:9 or any shape. For vertical clips, GIFs and avatars.
-- **Text on the picture:** one or more, on GIFs and videos, with the fonts on your computer and any color. Move and resize them with the mouse.
 - **Play just the selection:** one button loops the marked part before you export.
 - **Audio and subtitles:** pick the audio language, and which subtitles get drawn on the clip, or hide them.
 - **Max size:** type the site's limit and the quality adjusts to fit.
@@ -107,6 +111,12 @@ Drop a video, set start and end, export. One window, no clutter. The *tijereta* 
 - **Updates:** an **Update** button shows up when a new version is out. It installs by itself and keeps your settings.
 - **Requirements:** Windows 10 or 11, or Linux, 64-bit.
 - **Privacy:** your videos never leave your computer. Tijereta only contacts GitHub to check for updates.
+
+### Also: text on your GIFs and videos
+
+If you like, you can write something on the picture before exporting. Click **Add text**, pick a font from your computer and a color, and move or resize it with the mouse. You can add more than one, and it comes out just as you see it.
+
+![A GIF with two texts in Tijereta](img/text.png)
 
 ---
 
