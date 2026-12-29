@@ -28,7 +28,7 @@ Arrastrás un video, marcás inicio y fin, y exportás. Una sola ventana, sin mi
 - **Audio y subtítulos:** si el video trae varios, elegís el idioma del sonido y qué subtítulos quedan pegados en el clip, o los ocultás.
 - **Peso máximo:** escribís el límite del sitio y la calidad se acomoda para entrar.
 - **Aviso para 4chan:** te dice hasta cuántos segundos se ve bien el clip con el límite de cada tablón.
-- **Casi cualquier video:** MKV, MP4, WebM, AVI, MOV, TS, VOB y más. No hace falta K-Lite.
+- **Casi cualquier video:** MKV, MP4, WebM, AVI, MOV, TS, VOB y más. No hace falta K-Lite. También GIF y WebP animados.
 
 | Formato | Para qué |
 |---|---|
@@ -104,6 +104,7 @@ Drop a video, set start and end, export. One window, no clutter. The *tijereta* 
 - **Audio and subtitles:** pick the audio language, and which subtitles get drawn on the clip, or hide them.
 - **Max size:** type the site's limit and the quality adjusts to fit.
 - **4chan hint:** it tells you how long the clip can be and still look good within each board's limit.
+- **Opens almost anything:** MKV, MP4, WebM, AVI, MOV, TS, VOB and more, plus animated GIF and WebP.
 - **Formats:** WebM (AV1 or VP9), MP4 (H.264 or H.265), GIF, a direct cut with no re-encoding, and modes for TikTok (30 or 60 fps, no made-up frames), 4chan (fits each board's limit), Reddit, X, Instagram, WhatsApp · Telegram and Discord.
 - **Linux:** download **`Tijereta-x86_64.AppImage`** from [Releases](../../releases/latest), allow it to run as a program (`chmod +x`) and double-click it. Ubuntu 22.04, Debian 12, Fedora 36 or newer.
 - **Install on Windows:** download **`Tijereta-Setup.exe`** from [Releases](../../releases/latest). Pick *Normal* (Start menu and uninstaller) or *Portable* (app and settings in one folder). No admin rights needed.
