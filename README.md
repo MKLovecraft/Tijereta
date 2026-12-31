@@ -37,6 +37,8 @@ Arrastrás un video, marcás inicio y fin, y exportás. Una sola ventana, sin mi
 | MP4 H.264 | Se abre en cualquier lado |
 | MP4 H.265 | Pesa menos, pero no todos los sitios y equipos lo abren |
 | GIF | Sin sonido |
+| Imagen PNG | Para fotos e imágenes: recortadas o con texto |
+| Sticker de Telegram, sticker de WhatsApp | Del tamaño y peso que pide cada uno, con transparencia |
 | Corte directo | No recodifica la imagen. Empieza un poco antes de la marca |
 | TikTok | 1080p, hasta 30 fps |
 | TikTok 60 fps | 1080p, hasta 60 fps. No inventa cuadros: si el video tiene menos, quedan los que tiene |
@@ -50,6 +52,17 @@ Las redes recomprimen lo que subís y eso no se puede evitar: esos modos les dan
 Si querés, antes de exportar podés escribir algo sobre la imagen. Tocás **Poner texto**, elegís una fuente de tu compu y el color, y lo movés o agrandás con el mouse. Podés poner más de uno, y sale igual que como lo ves.
 
 ![Un GIF con dos textos en Tijereta](img/texto.png)
+
+### También: stickers
+
+Abrís un video, un GIF o una imagen (PNG, JPG, WebP), recortás lo que quieras y elegís **Sticker de Telegram** o **Sticker de WhatsApp**. Si el fondo es transparente, el sticker también.
+
+- **Telegram:** mandale el archivo a @Stickers con `/newvideo`, o con `/newpack` si es una imagen quieta. Los animados duran hasta 3 segundos.
+- **WhatsApp:** en WhatsApp Web, entrá a Stickers, tocá **Crear** y elegí el archivo. En el celular, usá una app para armar stickers. Los animados duran hasta 10 segundos.
+
+Para mandar un GIF transparente como GIF común, elegí un color en **Fondo**: esas aplicaciones no aceptan GIF transparentes.
+
+![Una imagen por salir como sticker en Tijereta](img/sticker-es.png)
 
 ### Instalar
 
@@ -105,7 +118,7 @@ Drop a video, set start and end, export. One window, no clutter. The *tijereta* 
 - **Max size:** type the site's limit and the quality adjusts to fit.
 - **4chan hint:** it tells you how long the clip can be and still look good within each board's limit.
 - **Opens almost anything:** MKV, MP4, WebM, AVI, MOV, TS, VOB and more, plus animated GIF and WebP. Transparent backgrounds are kept when you export a GIF.
-- **Formats:** WebM (AV1 or VP9), MP4 (H.264 or H.265), GIF, a direct cut with no re-encoding, and modes for TikTok (30 or 60 fps, no made-up frames), 4chan (fits each board's limit), Reddit, X, Instagram, WhatsApp · Telegram and Discord.
+- **Formats:** WebM (AV1 or VP9), MP4 (H.264 or H.265), GIF, PNG for pictures, Telegram and WhatsApp stickers, a direct cut with no re-encoding, and modes for TikTok (30 or 60 fps, no made-up frames), 4chan (fits each board's limit), Reddit, X, Instagram, WhatsApp · Telegram and Discord.
 - **Linux:** download **`Tijereta-x86_64.AppImage`** from [Releases](../../releases/latest), allow it to run as a program (`chmod +x`) and double-click it. Ubuntu 22.04, Debian 12, Fedora 36 or newer.
 - **Install on Windows:** download **`Tijereta-Setup.exe`** from [Releases](../../releases/latest). Pick *Normal* (Start menu and uninstaller) or *Portable* (app and settings in one folder). No admin rights needed.
 - **SmartScreen:** the app isn't signed, so Windows may warn you. Click **More info**, then **Run anyway**.
@@ -118,6 +131,17 @@ Drop a video, set start and end, export. One window, no clutter. The *tijereta* 
 If you like, you can write something on the picture before exporting. Click **Add text**, pick a font from your computer and a color, and move or resize it with the mouse. You can add more than one, and it comes out just as you see it.
 
 ![A GIF with two texts in Tijereta](img/text.png)
+
+### Also: stickers
+
+Open a video, a GIF or a picture (PNG, JPG, WebP), crop what you want and pick **Telegram sticker** or **WhatsApp sticker**. If the background is transparent, so is the sticker.
+
+- **Telegram:** send the file to @Stickers using `/newvideo`, or `/newpack` for a still picture. Animated ones last up to 3 seconds.
+- **WhatsApp:** on WhatsApp Web, go to Stickers, click **Create** and pick the file. On your phone, use a sticker maker app. Animated ones last up to 10 seconds.
+
+To send a transparent GIF as a regular GIF, pick a color under **Background**: those apps don't support transparent GIFs.
+
+![A picture about to become a sticker in Tijereta](img/sticker-en.png)
 
 ---
 
