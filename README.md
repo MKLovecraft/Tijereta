@@ -6,7 +6,7 @@
 
 **Sacá clips de películas, series y videos, cortados en el cuadro exacto. Para Windows, Linux y Android**
 
-**[⬇ Windows y Linux](../../releases/latest)** · **[⬇ Android](../../releases/download/android-v1.0.2/Tijereta-Android.apk)**
+**[⬇ Windows y Linux](../../releases/latest)** · **[⬇ Android](../../releases/download/android-v1.0.3/Tijereta-Android.apk)**
 
 [Español](#español) · [English](#english)
 
@@ -74,7 +74,7 @@ Todo lo de la compu, en el celular: cortes en el cuadro exacto, los mismos forma
 
 <img src="img/android-es.png" alt="Tijereta en un celular" width="280">
 
-1. En el celular, bajá **[`Tijereta-Android.apk`](../../releases/download/android-v1.0.2/Tijereta-Android.apk)** y abrilo.
+1. En el celular, bajá **[`Tijereta-Android.apk`](../../releases/download/android-v1.0.3/Tijereta-Android.apk)** y abrilo.
 2. Si te lo pide, aceptá instalar aplicaciones de esa fuente.
 
 Anda en Android 7 o más nuevo. Tiene sus propias versiones, aparte de las de la compu, y avisa cuando sale una.
@@ -168,7 +168,7 @@ Everything from the desktop app, on your phone: frame-exact cuts, the same forma
 
 <img src="img/android-en.png" alt="Tijereta on a phone" width="280">
 
-On your phone, download **[`Tijereta-Android.apk`](../../releases/download/android-v1.0.2/Tijereta-Android.apk)** and open it. If asked, allow installing apps from that source. Needs Android 7 or newer. It has its own versions, separate from the desktop ones, and tells you when a new one is out.
+On your phone, download **[`Tijereta-Android.apk`](../../releases/download/android-v1.0.3/Tijereta-Android.apk)** and open it. If asked, allow installing apps from that source. Needs Android 7 or newer. It has its own versions, separate from the desktop ones, and tells you when a new one is out.
 
 ---
 
