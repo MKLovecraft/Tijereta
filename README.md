@@ -4,9 +4,9 @@
 
 # Tijereta
 
-**Sacá clips de películas, series y videos, cortados en el cuadro exacto. Para Windows y Linux**
+**Sacá clips de películas, series y videos, cortados en el cuadro exacto. Para Windows, Linux y Android**
 
-**[⬇ Descargar Tijereta](../../releases/latest)**
+**[⬇ Windows y Linux](../../releases/latest)** · **[⬇ Android](../../releases/download/android-v1.0.2/Tijereta-Android.apk)**
 
 [Español](#español) · [English](#english)
 
@@ -24,7 +24,7 @@ Arrastrás un video, marcás inicio y fin, y exportás. Una sola ventana, sin mi
 - **Tres formas de marcar:** con botones, arrastrando las manijas o escribiendo el tiempo (`1:23.5`).
 - **Duración a medida:** ves cuánto dura lo que marcaste, y si escribís cuánto querés, en segundos o minutos, el fin se acomoda solo.
 - **Recortar un área:** marcás con el mouse una parte de la imagen y sale solo eso. La medida es libre, o fija en 9:16, 4:5, 1:1, 4:3 o 16:9. Para clips verticales, GIF y avatares.
-- **Recortar con forma:** rectángulo, puntas redondeadas, redonda o dibujada a mano alrededor de lo que quieras. Lo de afuera queda transparente en GIF, PNG y stickers.
+- **Cuadrada o redonda:** desde las esquinas se agranda sin perder la proporción y desde los bordes se estira para donde quieras. Lo que queda afuera de la redonda es transparente en GIF, PNG y stickers.
 - **Ver solo lo marcado:** un botón repite la parte elegida antes de exportar.
 - **Audio y subtítulos:** si el video trae varios, elegís el idioma del sonido y qué subtítulos quedan pegados en el clip, o los ocultás.
 - **Peso máximo:** escribís el límite del sitio y la calidad se acomoda para entrar.
@@ -56,16 +56,30 @@ Si querés, antes de exportar podés escribir algo sobre la imagen. Tocás **Pon
 
 ### También: stickers
 
-Abrís un video, un GIF o una imagen (PNG, JPG, WebP), recortás lo que quieras, también dibujando el borde a mano, y elegís **Sticker de Telegram** o **Sticker de WhatsApp**. Si el fondo es transparente, el sticker también.
+Abrís un video, un GIF o una imagen (PNG, JPG, WebP), recortás lo que quieras, cuadrado o redondo, y elegís **Sticker de Telegram** o **Sticker de WhatsApp**. Si el fondo es transparente, el sticker también.
 
 - **Telegram:** mandale el archivo a @Stickers con `/newvideo`, o con `/newpack` si es una imagen quieta. Los animados duran hasta 3 segundos.
-- **WhatsApp:** en WhatsApp Web, entrá a Stickers, tocá **Crear** y elegí el archivo. En el celular, usá una app para armar stickers. Los animados duran hasta 10 segundos.
+- **WhatsApp:** en WhatsApp Web, entrá a Stickers, tocá **Crear** y elegí el archivo. En el celular, usá [Tijereta para Android](#tijereta-para-android), que los agrega directo. Los animados duran hasta 10 segundos.
 
 Para mandar un GIF transparente como GIF común, elegí un color en **Fondo**: esas aplicaciones no aceptan GIF transparentes.
 
-![Un pájaro recortado a mano, por salir como sticker, en Tijereta](img/sticker-es.png)
+![Un pájaro con recorte redondo, por salir como sticker, en Tijereta](img/sticker-es.png)
 
-### Instalar
+### Tijereta para Android
+
+Todo lo de la compu, en el celular: cortes en el cuadro exacto, los mismos formatos, peso máximo, recorte cuadrado o redondo y textos.
+
+- **Stickers directos:** armás el paquete y se agrega solo a WhatsApp, y los animados pueden llevar sonido. También van a Telegram.
+- **Desde cualquier app:** abrís el video de la galería o lo mandás con **Compartir**.
+
+<img src="img/android-es.png" alt="Tijereta en un celular" width="280">
+
+1. En el celular, bajá **[`Tijereta-Android.apk`](../../releases/download/android-v1.0.2/Tijereta-Android.apk)** y abrilo.
+2. Si te lo pide, aceptá instalar aplicaciones de esa fuente.
+
+Anda en Android 7 o más nuevo. Tiene sus propias versiones, aparte de las de la compu, y avisa cuando sale una.
+
+### Instalar en la compu
 
 **En Windows**
 
@@ -103,7 +117,7 @@ Cuando hay una versión nueva aparece el botón **Actualizar** arriba a la derec
 
 ### Requisitos y privacidad
 
-Windows 10 u 11 de 64 bits, o Linux de 64 bits. Tus videos no salen de tu compu: Tijereta solo se conecta a GitHub para buscar actualizaciones.
+Windows 10 u 11 de 64 bits, Linux de 64 bits, o Android 7 o más nuevo. Tus videos no salen de tu compu ni de tu celular: Tijereta solo se conecta a GitHub para buscar actualizaciones.
 
 ## English
 
@@ -114,7 +128,7 @@ Drop a video, set start and end, export. One window, no clutter. The *tijereta* 
 - **Exact cuts:** what you see when you set a mark is the first and last frame of the clip.
 - **Set the length:** see how long your selection is, or type how long you want it, in seconds or minutes, and the end moves by itself.
 - **Crop an area:** drag over part of the picture and export just that. Any size you like, or locked to 9:16, 4:5, 1:1, 4:3 or 16:9. For vertical clips, GIFs and avatars.
-- **Crop to a shape:** rectangle, rounded corners, round, or drawn freehand around whatever you want. The outside is transparent in GIFs, PNGs and stickers.
+- **Square or round:** drag a corner to resize it without losing its proportions, or a side to stretch it that way. Outside the round one it's transparent in GIFs, PNGs and stickers.
 - **Play just the selection:** one button loops the marked part before you export.
 - **Audio and subtitles:** pick the audio language, and which subtitles get drawn on the clip, or hide them.
 - **Max size:** type the site's limit and the quality adjusts to fit.
@@ -125,8 +139,8 @@ Drop a video, set start and end, export. One window, no clutter. The *tijereta* 
 - **Install on Windows:** download **`Tijereta-Setup.exe`** from [Releases](../../releases/latest). Pick *Normal* (Start menu and uninstaller) or *Portable* (app and settings in one folder). No admin rights needed.
 - **SmartScreen:** the app isn't signed, so Windows may warn you. Click **More info**, then **Run anyway**.
 - **Updates:** an **Update** button shows up when a new version is out. It installs by itself and keeps your settings.
-- **Requirements:** Windows 10 or 11, or Linux, 64-bit.
-- **Privacy:** your videos never leave your computer. Tijereta only contacts GitHub to check for updates.
+- **Requirements:** Windows 10 or 11, or Linux, 64-bit. Android 7 or newer.
+- **Privacy:** your videos never leave your computer or phone. Tijereta only contacts GitHub to check for updates.
 
 ### Also: text on your GIFs and videos
 
@@ -136,14 +150,25 @@ If you like, you can write something on the picture before exporting. Click **Ad
 
 ### Also: stickers
 
-Open a video, a GIF or a picture (PNG, JPG, WebP), crop what you want, even by drawing around it, and pick **Telegram sticker** or **WhatsApp sticker**. If the background is transparent, so is the sticker.
+Open a video, a GIF or a picture (PNG, JPG, WebP), crop what you want, square or round, and pick **Telegram sticker** or **WhatsApp sticker**. If the background is transparent, so is the sticker.
 
 - **Telegram:** send the file to @Stickers using `/newvideo`, or `/newpack` for a still picture. Animated ones last up to 3 seconds.
-- **WhatsApp:** on WhatsApp Web, go to Stickers, click **Create** and pick the file. On your phone, use a sticker maker app. Animated ones last up to 10 seconds.
+- **WhatsApp:** on WhatsApp Web, go to Stickers, click **Create** and pick the file. On your phone, use [Tijereta for Android](#tijereta-for-android), which adds them directly. Animated ones last up to 10 seconds.
 
 To send a transparent GIF as a regular GIF, pick a color under **Background**: those apps don't support transparent GIFs.
 
-![A bird cut out freehand, about to become a sticker, in Tijereta](img/sticker-en.png)
+![A bird with a round crop, about to become a sticker, in Tijereta](img/sticker-en.png)
+
+### Tijereta for Android
+
+Everything from the desktop app, on your phone: frame-exact cuts, the same formats, max size, square or round crops and text.
+
+- **Direct stickers:** build a pack and it goes straight into WhatsApp, and animated ones can have sound. Telegram works too.
+- **From any app:** open a video from the gallery or send it with **Share**.
+
+<img src="img/android-en.png" alt="Tijereta on a phone" width="280">
+
+On your phone, download **[`Tijereta-Android.apk`](../../releases/download/android-v1.0.2/Tijereta-Android.apk)** and open it. If asked, allow installing apps from that source. Needs Android 7 or newer. It has its own versions, separate from the desktop ones, and tells you when a new one is out.
 
 ---
 
