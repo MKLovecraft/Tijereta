@@ -23,7 +23,8 @@ Arrastrás un video, marcás inicio y fin, y exportás. Una sola ventana, sin mi
 - **Corte exacto:** lo que ves al marcar es el primer y el último cuadro del clip.
 - **Tres formas de marcar:** con botones, arrastrando las manijas o escribiendo el tiempo (`1:23.5`).
 - **Duración a medida:** ves cuánto dura lo que marcaste, y si escribís cuánto querés, en segundos o minutos, el fin se acomoda solo.
-- **Recortar un área:** marcás con el mouse una parte de la imagen y sale solo eso, en 9:16, 4:5, 1:1, 4:3, 16:9 o la forma que quieras. Para clips verticales, GIF y avatares.
+- **Recortar un área:** marcás con el mouse una parte de la imagen y sale solo eso. La medida es libre, o fija en 9:16, 4:5, 1:1, 4:3 o 16:9. Para clips verticales, GIF y avatares.
+- **Recortar con forma:** rectángulo, puntas redondeadas, redonda o dibujada a mano alrededor de lo que quieras. Lo de afuera queda transparente en GIF, PNG y stickers.
 - **Ver solo lo marcado:** un botón repite la parte elegida antes de exportar.
 - **Audio y subtítulos:** si el video trae varios, elegís el idioma del sonido y qué subtítulos quedan pegados en el clip, o los ocultás.
 - **Peso máximo:** escribís el límite del sitio y la calidad se acomoda para entrar.
@@ -55,14 +56,14 @@ Si querés, antes de exportar podés escribir algo sobre la imagen. Tocás **Pon
 
 ### También: stickers
 
-Abrís un video, un GIF o una imagen (PNG, JPG, WebP), recortás lo que quieras y elegís **Sticker de Telegram** o **Sticker de WhatsApp**. Si el fondo es transparente, el sticker también.
+Abrís un video, un GIF o una imagen (PNG, JPG, WebP), recortás lo que quieras, también dibujando el borde a mano, y elegís **Sticker de Telegram** o **Sticker de WhatsApp**. Si el fondo es transparente, el sticker también.
 
 - **Telegram:** mandale el archivo a @Stickers con `/newvideo`, o con `/newpack` si es una imagen quieta. Los animados duran hasta 3 segundos.
 - **WhatsApp:** en WhatsApp Web, entrá a Stickers, tocá **Crear** y elegí el archivo. En el celular, usá una app para armar stickers. Los animados duran hasta 10 segundos.
 
 Para mandar un GIF transparente como GIF común, elegí un color en **Fondo**: esas aplicaciones no aceptan GIF transparentes.
 
-![Una imagen por salir como sticker en Tijereta](img/sticker-es.png)
+![Un pájaro recortado a mano, por salir como sticker, en Tijereta](img/sticker-es.png)
 
 ### Instalar
 
@@ -112,7 +113,8 @@ Drop a video, set start and end, export. One window, no clutter. The *tijereta* 
 
 - **Exact cuts:** what you see when you set a mark is the first and last frame of the clip.
 - **Set the length:** see how long your selection is, or type how long you want it, in seconds or minutes, and the end moves by itself.
-- **Crop an area:** drag over part of the picture and export just that, in 9:16, 4:5, 1:1, 4:3, 16:9 or any shape. For vertical clips, GIFs and avatars.
+- **Crop an area:** drag over part of the picture and export just that. Any size you like, or locked to 9:16, 4:5, 1:1, 4:3 or 16:9. For vertical clips, GIFs and avatars.
+- **Crop to a shape:** rectangle, rounded corners, round, or drawn freehand around whatever you want. The outside is transparent in GIFs, PNGs and stickers.
 - **Play just the selection:** one button loops the marked part before you export.
 - **Audio and subtitles:** pick the audio language, and which subtitles get drawn on the clip, or hide them.
 - **Max size:** type the site's limit and the quality adjusts to fit.
@@ -134,14 +136,14 @@ If you like, you can write something on the picture before exporting. Click **Ad
 
 ### Also: stickers
 
-Open a video, a GIF or a picture (PNG, JPG, WebP), crop what you want and pick **Telegram sticker** or **WhatsApp sticker**. If the background is transparent, so is the sticker.
+Open a video, a GIF or a picture (PNG, JPG, WebP), crop what you want, even by drawing around it, and pick **Telegram sticker** or **WhatsApp sticker**. If the background is transparent, so is the sticker.
 
 - **Telegram:** send the file to @Stickers using `/newvideo`, or `/newpack` for a still picture. Animated ones last up to 3 seconds.
 - **WhatsApp:** on WhatsApp Web, go to Stickers, click **Create** and pick the file. On your phone, use a sticker maker app. Animated ones last up to 10 seconds.
 
 To send a transparent GIF as a regular GIF, pick a color under **Background**: those apps don't support transparent GIFs.
 
-![A picture about to become a sticker in Tijereta](img/sticker-en.png)
+![A bird cut out freehand, about to become a sticker, in Tijereta](img/sticker-en.png)
 
 ---
 
